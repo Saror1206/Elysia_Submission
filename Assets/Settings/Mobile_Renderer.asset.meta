@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 65bc7dbf4170f435aa868c779acfb082
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326921
+  packageName: Medieval_Assassin_Girl
+  packageVersion: 1.0
+  assetPath: Assets/Settings/Mobile_Renderer.asset
+  uploadId: 773757
